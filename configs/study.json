@@ -1,0 +1,18 @@
+{
+  "execution": {"actions_per_model_step": 5, "max_env_steps": 100},
+  "planner": {"candidates": 128, "horizon": 6, "chunk_size": 3},
+  "inference_batch_size": 16,
+  "primary": {
+    "task": "mw-reach-wall", "first_seed": 0, "episodes": 100,
+    "methods": ["single", "random", "jepa"]
+  },
+  "sweep": {
+    "task": "mw-reach-wall", "first_seed": 1000, "episodes": 50,
+    "candidates": [64, 128, 300], "horizons": [3, 6, 9]
+  },
+  "secondary": {
+    "task": "mw-reach", "first_seed": 2000, "episodes": 50,
+    "methods": ["single", "random", "jepa"], "requires_compatibility_check": true
+  },
+  "cem_extension": {"cem_iterations": 3, "elite_fraction": 0.1, "min_std_fraction": 0.01}
+}

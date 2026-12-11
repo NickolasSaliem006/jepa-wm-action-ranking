@@ -1,0 +1,2 @@
+# CPU planner, seed manifests and synthetic smoke run. Full inference setup is in docs/setup.md.
+numpy>=1.24,<3

@@ -1,0 +1,4 @@
+-r requirements.txt
+metaworld==3.0.0
+gymnasium==1.2.1
+mujoco==3.8.0
